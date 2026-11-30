@@ -1,0 +1,14 @@
+flowchart TD
+    A[CanSat Flight Simulator] --> B[Telemetry Packet]
+    B --> C[Mission State and Packet History]
+    C --> D[Alert Engine]
+    C --> E[Streamlit Ground Station]
+    D --> E
+    E --> F[Mission Metrics and Flight Phase]
+    E --> G[Altitude and Sensor Trend Charts]
+    E --> H[Telemetry Packet Log]
+    H --> I[CSV Export]
+    J[Diagnostic Test Bench] --> K[Synthetic Fault Packet]
+    K --> D2[Alert Engine]
+    D2 --> L[Isolated Diagnostic Results]
+    L --> E
